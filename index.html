@@ -75,26 +75,49 @@ function jump(sectionid='')
 <img src="images/MPAS_logo.png" style="height:84px; width:250px">
 <img src="images/mss-ccrs-logo.png" style="height:84px; width:400px">
 <img src="images/Astar_logo.png" style="height:84px; width:250px">
-<h1>Hands-on exercises for CAWRAS initial MPAS-JEDI training</h1>
+
+<h1>Welcome to the MPAS-JEDI User Guide for CAWRET</h1>
 
 <p class="top">
-This web page is intended to serve as a guide through the hands-on practical exercises within the
-initial training course on MPAS-JEDI, which is aimed at participants within the Climate and Weather
-Research Alliance Singapore (CAWRAS).
-The exercises are split into 5 main sections, each focusing on a specific aspect 
-of using the MPAS-JEDI data assimilation system.
+This web page serves as an instructional guide for using the MPAS-JEDI data assimilation system 
+within the CAWRET Weather Science Research Programme (WSRP) projects. It is intended to help users 
+understand the practical workflow, required files, execution steps, and expected outputs when working 
+with MPAS-JEDI for atmospheric data assimilation experiments.
 </p>
 
 <p class="top">
-The test dataset is available under ASPIRE 2A under the CAWRAS project folder 
-/home/project/13004327/training_service/2026-MPAS-JEDI.
+MPAS-JEDI combines the Model for Prediction Across Scales (MPAS) with the Joint Effort for Data 
+assimilation Integration (JEDI) framework. Within CAWRET, it is used to support research and 
+development activities related to weather prediction, data assimilation, observation processing, 
+and model evaluation. Detailed information about the WSRP and CAWRET programme can be found at the 
+<a href="https://www.a-star.edu.sg/ihpc/cawret" target="_blank">CAWRET website</a>.
 </p>
 
 <p class="top">
-You can proceed through the sections of this practical guide at your own pace. It is highly recommended
-to go through the exercises in order, since later exercises may require the output of earlier ones.
-Clicking the grey headers will expand each section or subsection.
+The instructions in this guide are organized into five main sections. Each section focuses on a 
+specific part of the MPAS-JEDI workflow, including environment setup, input data preparation, 
+configuration files, running MPAS-JEDI applications, and reviewing output files. Users are encouraged 
+to follow the sections in order, especially if they are new to MPAS-JEDI or data assimilation workflows.
 </p>
+
+<p class="top">
+The test dataset required for the examples in this guide is available on Aspire2A under the CAWRET project 
+folder:
+</p>
+
+<pre>
+/home/project/13004327/training_service/2026-MPAS-JEDI
+</pre>
+
+<p class="top">
+Users should ensure that they have access to the Aspire2A system and the appropriate CAWRET project 
+directory before running the examples. The dataset contains the input files, configuration files, and 
+supporting resources needed to carry out the MPAS-JEDI workflow described in this guide.
+</p>
+
+
+
+
 
 <!-- ============================================================================== -->
 <!-- === 0. Prerequisites and environment setup                         =========== -->
@@ -300,7 +323,7 @@ the training course</b>. Instead, please set an environment variable named
 <code>bundle_dir</code> that points to a directory containing pre-compiled executables:
 </p>
 <pre class="terminal">
-<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/training_service/2026-MPAS-JEDI/SINGV-NG-1.0/build
+<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/software_service/MPAS-JEDI-SINGV-NG/MPAS-BUNDLE/build
 </pre>
 </div>
 
@@ -651,7 +674,7 @@ the <em class="terminal">make</em> command:
 </p>
 
 <pre class="terminal">
-<em class="prompt">$ </em>source /home/project/13004327/training_service/2026-MPAS-JEDI/SINGV-NG-1.0/code/env-setup/gnu-aspire2a.sh
+<em class="prompt">$ </em>source /home/project/13004327/software_service/MPAS-JEDI-SINGV-NG/MPAS-BUNDLE/code/env-setup
 <em class="prompt">$ </em>mkdir build 
 <em class="prompt">$ </em>cd build
 <em class="prompt">$ </em>cmake .. -DNCEP_BUFR_LIB=/data/projects/13004327/software_service/spack-stack/1.8-mos3r3n/envs/mpas-bundle/install/gcc/11.2.0/bufr-12.1.0-eemymeq/lib64/libbufr_4.so
@@ -808,7 +831,7 @@ Then, set an environment variable that points to the mpas-bundle directory
 </p>
 
 <pre class="terminal">
-<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/training_service/2026-MPAS-JEDI/SINGV-NG-1.0/build
+<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/software_service/MPAS-JEDI-SINGV-NG/MPAS-BUNDLE/build
 </pre>
 
 <p>
@@ -991,7 +1014,7 @@ pre-built executables as follows.
 </p>
 
 <pre class="terminal">
-<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/training_service/2026-MPAS-JEDI/SINGV-NG-1.0/build
+<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/software_service/MPAS-JEDI-SINGV-NG/MPAS-BUNDLE/build
 </pre>
 
 <p>
@@ -1173,7 +1196,7 @@ First, create and move to a new working directory for this test:
 <p>
 Now, set the bundle_dir environment variable:
 <pre class="terminal">
-<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/training_service/2026-MPAS-JEDI/SINGV-NG-1.0/build
+<em class="prompt">$ </em>export bundle_dir=/home/project/13004327/software_service/MPAS-JEDI-SINGV-NG/MPAS-BUNDLE/build
 </pre>
 </p>
 
